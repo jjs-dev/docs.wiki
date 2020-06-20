@@ -1,6 +1,6 @@
 Эта страница описывает, как запускать JJS в Kubernetes-кластере.
 
-TODO: залить чарт.
+Helm chart: репозиторий jjs-dev/jjs, путь k8s/jjs.
 # Сборка
 В команду `cargo jjs-build ...` следует добавить `--enable-feature=k8s`, она активирует специальные интеграции с Kubernetes.
 # Конфиги
